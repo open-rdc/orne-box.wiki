@@ -5,11 +5,18 @@
 * R-Fans-16の動作電圧は**9~36V**です．推奨電圧は12Vです． 
 
 ## セットアップ
-1. Jetson AGX XavierのROSのワークスペースに[このリポジトリ](https://github.com/BluewhaleRobot/rfans_driver)をクローンします．
+1. 製品付属のUSBメモリにR-Fans-ROS-Driver_vx.x.xというROSパッケージが入ったフォルダがあります．そのフォルダの中に入っているROSDriver.zipを展開して，そのフォルダをワークスペース内(例：catkin_ws/src)に移動させてください.
+
 ```
-cd ~/catkin_ws/src
-git clone https://github.com/BluewhaleRobot/rfans_driver.git
-```  
+cd /your/path/to/R-Fans-ROS-Driver_vx.x.x
+unzip ROSDriver.zip
+mv ROSDriver ~/catkin_ws/src
+```
+
+2. 依存するライブラリをインストールします．
+```
+sudo apt-get install libpcap-dev
+```
 2. ビルドします．
 ```
 cd ~/catkin_ws
