@@ -17,16 +17,16 @@ mv ROSDriver ~/catkin_ws/src
 ```
 sudo apt-get install libpcap-dev
 ```
-2. ビルドします．
+3. ビルドします．
 ```
 cd ~/catkin_ws
 catkin build
 ```
-3. rfans_driver内のlaunchファイルに書かれているmodelを**R-Fans-16**に書き換えてください．
-4. ノードを起動します．
+4. rfans_driver内のlaunchファイルに書かれているmodelを**R-Fans-16**に書き換えてください．
+5. ノードを起動します．
 ```
 roslaunch rfans_driver node_manager.launch
 ```
-5. rvizを起動して動作確認をします．rvizで点群を可視化するためにはglobal_frameを**world**に設定して，addボタンを押して追加すると見ることができます．  
+6. rvizを起動して動作確認をします．rvizで点群を可視化するためにはglobal_frameを**world**に設定して，addボタンを押して追加すると見ることができます．  
 動作確認の様子: https://youtu.be/bvi28ZU9-d0
 
