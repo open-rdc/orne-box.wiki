@@ -16,3 +16,5 @@
 
 * [[Set up R Fans 16]]
 
+* [[Set up GNSS Receiver(SCR-u2t,-Independent-positioning)]]
+
