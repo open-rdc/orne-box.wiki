@@ -14,3 +14,5 @@
 
 * [[Jetson Xavier Initial Setup]]
 
+* [[Set up R Fans 16]]
+
