@@ -34,7 +34,7 @@ git clone -b rtklib_2.4.3 https://github.com/tomojitakasu/RTKLIB.git
 * Ntripサーバから基準局情報を取得する
 ```
 cd str2str/gcc
-./str2str -in ntrip://rtk2go.com:2101/[基準局のMountPoint] -out serial://ttyACM0:112500
+./str2str -in ntrip://rtk2go.com:2101/[基準局のMountPoint] -out serial://ttyACM0:115200
 ```
 > * 基準局のMountPointは[善意の基準局掲示板](https://rtk.silentsystem.jp)等のMt.Ptを参照
 > * 接続先、ボーレートは要確認のこと
