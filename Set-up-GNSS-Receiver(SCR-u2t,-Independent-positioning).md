@@ -61,7 +61,7 @@ publish:
   all: true
   aid:
     hui: false
- nav:
+  nav:
     posecef: false
 ```
 
