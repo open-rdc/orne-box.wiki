@@ -14,7 +14,7 @@
 
 * [[Jetson Xavier Initial Setup]]
 
-* [[PC Setup]]
+* [[PC Setup for ORNE-box]]
 
 * [[Set up R Fans 16]]
 
