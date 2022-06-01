@@ -37,10 +37,9 @@ ROSのバージョン:noetic
 > catkin config -DCMAKE_BUILD_TYPE=Release
 > ```
 * ビルドします
-```
-catkin build
-```
-
-```
-echo "source ~/orne_ws/devel/setup.bash" >> ~/.bashrc
-```
+> ```
+> catkin build
+> ```
+> ```
+> echo "source ~/orne_ws/devel/setup.bash" >> ~/.bashrc
+> ```
