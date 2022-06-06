@@ -19,7 +19,7 @@ ROSのバージョン:noetic
 > wget -P src/
 > ```
 > ```
-> https://raw.githubusercontent.com/open-rdc/orne-box/IGC8810-patch-1/orne_box_pkgs.install
+> https://raw.githubusercontent.com/open-rdc/orne-box/TC_2021/orne_box_pkgs.install
 > ```
 > ```
 > vcs import --recursive src < src/orne_box_pkgs.install
