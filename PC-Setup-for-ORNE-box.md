@@ -33,7 +33,6 @@ ROSのバージョン:noetic
 > ```
 > catkin config -DCMAKE_BUILD_TYPE=Release
 > ```
-* ビルドします
 > ```
 > catkin build
 > ```
