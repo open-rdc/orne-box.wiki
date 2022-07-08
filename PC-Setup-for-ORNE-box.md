@@ -1,20 +1,20 @@
 
-ORNE-boxに乗せるPCの環境構築を行うページです.
+ORNE-boxに搭載するコンピュータに環境構築を行うページ
 
 ROSのバージョン:noetic
-* catkin buildを使用するためにpython3-catkin-toolsをインストールします.
+* 環境構築に必要なパッケージのインストール
 
 > ```
 > sudo apt update && sudo apt install python3-catkin-tools python3-vcstool wget
 > ```
-* ORNE用のワークスペースを作成します
+* ORNE用のワークスペースを作成
 > ```
 > mkdir -p ~/orne_ws/src
 > ```
 > ```
 > cd ~/orne_ws
 > ```
-* ORNE-boxのgithubからソースコードをダウンロードしてきます.
+* ORNE-boxのgithubからソースコードをダウンロード
 > ```
 > wget -P src/ https://raw.githubusercontent.com/open-rdc/orne-box/TC_2021/orne_box_pkgs.install
 > ```
