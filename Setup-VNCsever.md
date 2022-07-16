@@ -18,7 +18,7 @@
 >   mkdir x11vnc.service
 >   sudo vim x11vnc.service
 > ```
-## x11vnc.serviceに記入
+### x11vnc.serviceに記入
 > ```
 > [Unit]
 > Description=x11vnc (Remote access)
@@ -36,7 +36,7 @@
 >  WantedBy=graphical.target
 >  ```
 
-## systemdへ登録し起動
+### systemdへ登録し起動
 >  ```
 > sudo systemctl daemon-reload
 > sudo systemctl enable x11vnc
