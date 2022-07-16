@@ -42,3 +42,41 @@
 > sudo systemctl enable x11vnc
 > sudo systemctl start x11vnc
 >  ```
+
+## ダミーディスプレイ設定
+この状態ではPCにHDMIケーブルが刺さっていないとVNCviwerで操作出来ません．そのため，ダミーとなるディスプレイを設定します
+>  ```
+> sudo apt install xserver-xorg-video-dummy-lts-xenial
+>  ```
+
+>  ```
+> sudo vim /usr/share/X11/xorg.conf.d/80-dummy.conf
+>  ```
+に
+>  ```
+> Section "Device"
+> 	Identifier	"Card0"
+> 	Driver		"dummy"
+> 	VideoRam 256000
+> EndSection
+> 
+> Section "Monitor"
+> 	Identifier "Monitor0"
+> 	HorizSync 5.0-1000.0
+> 	VertRefresh 5.0-200.0
+> 	# 1920x1080 59.94 Hz (CVT) hsync: 67.13 kHz; pclk: 174.00 MHz
+> 	Modeline "1920x1080_60.00"  174.00  1936 2064 2264 2592  1080 1083 1093 1120 -hsync +vsync
+> EndSection
+> 
+> 
+> Section "Screen"
+> 	Identifier	"Screen0"
+> 	Monitor	"Monitor0"
+> 	Device		"Card0"
+> 	DefaultDepth 24
+> 	SubSection "Display"
+> 	Depth 24
+> 	Modes "1920x1080"
+>    	EndSubSection
+> EndSection
+>  ```
