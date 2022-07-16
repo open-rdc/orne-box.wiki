@@ -16,7 +16,7 @@
 
 * [[PC Setup for ORNE-box]]
 
-* [[Setup VNCsever for ORNE-box PC]]
+* [[Setup VNCsever]]
 
 * [[Set up R Fans 16]]
 
