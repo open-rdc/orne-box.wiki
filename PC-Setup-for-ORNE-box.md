@@ -16,7 +16,7 @@ ROSのバージョン:noetic
 > ```
 * ORNE-boxのgithubからソースコードをダウンロード
 > ```
-> wget -P src/ https://raw.githubusercontent.com/open-rdc/orne-box/TC_2021/orne_box_pkgs.install
+> wget -P src/ https://raw.githubusercontent.com/open-rdc/orne-box/master/orne_box_pkgs.install
 > ```
 > ```
 > vcs import --recursive src < src/orne_box_pkgs.install
