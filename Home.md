@@ -10,6 +10,8 @@
 
 * [parts list](https://docs.google.com/spreadsheets/d/1bfO5950ycwAQPYCY2cmw7GiCKbrLYTgWOK-115cJ8uA/edit?usp=sharing)
 
+* [System diagram](https://drive.google.com/file/d/1o24vefnE82FA1YqvH57c69BclJv-cmmd/view?usp=sharing)
+
 ### System
 
 * [[Jetson Xavier Initial Setup]]
