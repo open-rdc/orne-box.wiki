@@ -8,7 +8,7 @@
 
 ### Electronics
 
-*
+*　[parts list](https://docs.google.com/spreadsheets/d/1bfO5950ycwAQPYCY2cmw7GiCKbrLYTgWOK-115cJ8uA/edit?usp=sharing)
 
 ### System
 
