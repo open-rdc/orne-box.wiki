@@ -4,7 +4,6 @@
 
 ### Mechanism
 
-* [Design Data](https://drive.google.com/drive/folders/1FTzKjHyfmug_UDPVUtk7wh9Z_zvEPqiV?usp=sharing)
 
 ### Electronics
 
