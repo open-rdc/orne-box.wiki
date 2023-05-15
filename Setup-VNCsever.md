@@ -81,3 +81,5 @@ lightdmに変更
 >    	EndSubSection
 > EndSection
 >  ```
+## 参考URL
+https://mixture.dcmnjp.net/linux/ubuntu/x11vnc.html
