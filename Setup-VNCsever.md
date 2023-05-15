@@ -1,5 +1,6 @@
 # Setup VNCsever for ORNE-box PC
 ## ディスプレイマネージャーの変更
+lightdmに変更
 
 > ```
 >  sudo apt install lightdm
@@ -15,7 +16,6 @@
 
 > ```
 >   cd /etc/sytemd/system
->   mkdir x11vnc.service
 >   sudo vim x11vnc.service
 > ```
 ### x11vnc.serviceに記入
@@ -26,7 +26,7 @@
 > 
 > [Service]
 > Type=simple
-> ExecStart=/usr/bin/x11vnc -usepw -rfbauth /home/orne-box2/.vnc/passwd -forever -noxdamage -repeat -shared  
+> ExecStart=/usr/bin/x11vnc -auth guess -display :0 -rfbauth /etc/.vncpasswd -rfbport 5900 -forever -loop -noxdamage -repeat -shared
 > ExecStop=/bin/kill -TERM $MAINPID
 > ExecReload=/bin/kill -HUP $MAINPID
 > KillMode=control-group
