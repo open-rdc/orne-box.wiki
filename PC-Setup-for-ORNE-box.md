@@ -39,3 +39,9 @@ ROSのバージョン:noetic
 > ```
 > echo "source ~/orne_ws/devel/setup.bash" >> ~/.bashrc
 > ```
+* メモ<br>
+IMU関係のパッケージのビルド時にエラーが出る場合があるが，2度catkin buildを実行するとビルドできる場合がある．<br>
+以下のようにオプションをつけて実行すると依存関係に問題がないパッケージのビルドを続行できる．
+> ```
+> catkin build --continue-on-failure
+> ```
