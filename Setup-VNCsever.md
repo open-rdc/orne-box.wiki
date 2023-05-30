@@ -15,7 +15,7 @@ lightdmに変更
 ## VNXserver自動起動
 
 > ```
->   cd /etc/sytemd/system
+>   cd /etc/systemd/system
 >   sudo vim x11vnc.service
 > ```
 ### x11vnc.serviceに記入
