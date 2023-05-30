@@ -12,6 +12,11 @@ lightdmに変更
 >   sudo apt install x11vnc
 > ```
 
+## VNCパスワード設定
+パスワードを求められるため”orne”と入力
+> ```
+sudo x11vnc -storepasswd /etc/.vncpasswd
+> ```
 ## VNXserver自動起動
 新規にファイルを作成
 > ```
