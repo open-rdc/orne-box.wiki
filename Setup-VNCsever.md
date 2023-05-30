@@ -13,7 +13,7 @@ lightdmに変更
 > ```
 
 ## VNXserver自動起動
-
+新規にファイルを作成
 > ```
 >   cd /etc/systemd/system
 >   sudo vim x11vnc.service
