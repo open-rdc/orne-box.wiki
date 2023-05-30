@@ -13,9 +13,9 @@ lightdmに変更
 > ```
 
 ## VNCパスワード設定
-パスワードを求められるため”orne”と入力
+以下のコマンドを実行するとVNCにログインする時のパスワードを求められるため入力する
 > ```
-sudo x11vnc -storepasswd /etc/.vncpasswd
+> sudo x11vnc -storepasswd /etc/.vncpasswd
 > ```
 ## VNXserver自動起動
 新規にファイルを作成
