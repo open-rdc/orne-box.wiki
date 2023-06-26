@@ -16,7 +16,7 @@
 
 * [[Jetson Xavier Initial Setup]]
 
-* [[PC Setup for ORNE-box]]
+* [[Set up ORNE-box environment on Ubuntu]]
 
 * [[Setup VNCsever]]
 
