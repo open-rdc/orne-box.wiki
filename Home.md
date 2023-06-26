@@ -18,7 +18,7 @@
 
 * [[Set up ORNE-box environment on Ubuntu]]
 
-* [[Setup VNCsever]]
+* [[Set up VNCsever]]
 
 * [[Set up R Fans 16]]
 
